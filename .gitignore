@@ -1,0 +1,13 @@
+# Build artifacts
+/bin/
+/pos
+*.test
+*.out
+
+# Exported demo/user reports
+results/
+
+# OS and IDE files
+.DS_Store
+.idea/
+.vscode/
